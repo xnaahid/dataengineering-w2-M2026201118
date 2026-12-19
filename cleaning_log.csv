@@ -8,3 +8,4 @@ orders_normalize_status,60372,60372,14971,Ardıcıllıq: 'Completed' -> 'complet
 customers_drop_duplicates,2140,2118,22,Unikallıq: təkrarlanan customer_id sətirləri silindi
 customers_normalize_city,2118,2118,1282,Ardıcıllıq: şəhər adları 4 standart formata gətirildi
 customers_keep_null_email,2118,2118,73,Tamlıq: boş email gəlir analizinə mane olmadığı üçün sətirlər saxlanıldı
+merge_drop_orphan_orders,60372,59498,874,Tamlıq/Düzgünlük: müştəri cədvəlində qarşılığı olmayan sifarişlər silindi
