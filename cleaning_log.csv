@@ -1,0 +1,10 @@
+﻿addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+orders_drop_duplicates,61445,61118,327,Unikallıq: tam dublikat sifariş sətirləri silindi
+orders_drop_na_amount,61118,60926,192,Tamlıq: məbləği N/A olan sifarişlər silindi
+orders_drop_nonpositive_amount,60926,60634,292,Düzgünlük: mənfi və sıfır məbləğlər silindi
+orders_drop_future_dates,60634,60496,138,Vaxtında olma: 2027-ci ilə aid gələcək tarixli sətirlər silindi
+orders_drop_outliers,60496,60372,124,Dəqiqlik: 1000-dən böyük anomaliya (500x) məbləğlər silindi
+orders_normalize_status,60372,60372,14971,Ardıcıllıq: 'Completed' -> 'completed' vahid formata gətirildi
+customers_drop_duplicates,2140,2118,22,Unikallıq: təkrarlanan customer_id sətirləri silindi
+customers_normalize_city,2118,2118,1282,Ardıcıllıq: şəhər adları 4 standart formata gətirildi
+customers_keep_null_email,2118,2118,73,Tamlıq: boş email gəlir analizinə mane olmadığı üçün sətirlər saxlanıldı
